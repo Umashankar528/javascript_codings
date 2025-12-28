@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        //create a html page to denmonstrate the use of DOM traversing and DOM manipulation
+        function displayName(){
+            var txtobj=document.getElementById("uname");
+            var txtvalue=txtobj.value;
+            document.getElementById("para").innerText=("Your name is: "+txtvalue);
+        }
+    </script>
+</head>
+<body>
+    <input type="text" id="uname" placeholder="Enter your name"/>
+    <br><br>
+    <p id="para"></p>
+    <input type="button" name="" value="GetName" onclick="displayName()">
+</body>
+</html>

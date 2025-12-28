@@ -1,0 +1,29 @@
+<!-- create a html page to read number from textbox and print table of that number is text area tag on click of a button -->
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function Printtable(){
+            var num = document.getElementById("val1").value;
+            var res = "";
+
+            for(var x = 1; x <= 10; x++){
+                res =res+num*x+"\n";
+            }
+
+            document.getElementById("table").value = res;
+        }
+    </script>
+</head>
+<body>
+    
+    <input type="text" name="" id="val1" placeholder="Enter any number">
+    <br><br>
+    <input type="button" value="Print" onclick="Printtable()">
+    <br><br>
+    <textarea style="height: 300px;width: 200px;" id="table"></textarea>
+</body>
+</html>

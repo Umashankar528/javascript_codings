@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function getvalue(){
+            var res=document.getElementById("para").innerText;
+            document.getElementById("dv").innerText=res;
+        }
+         function getvalue2(){
+            var res1=document.getElementById("para").innerHTML;
+            document.getElementById("dv").innerHTML=res1;
+        }
+    </script>
+</head>
+<body>
+    <div id="para">
+    <b>This is bold format</b><br>
+    <i>Js is simple to learn</i><br>
+    <h2>Main features DOM Manipulation</h2>
+    </div>
+    <br><br>
+    <input type="button" value="Plaintext" onclick="getvalue()">
+    <input type="button" value="Htmltext" onclick="getvalue2()">
+
+    <div id="dv" style="height: 200px;width: 600px;border: 2px solid black;" >
+
+    </div>
+</body>
+</html>

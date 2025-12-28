@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        //create a html page to read two number from textbox and find the max number show result in span tag.
+        function findmax(){
+      var num1=document.getElementById("val1").value;
+      var num2=document.getElementById("val2").value;
+      max=num1>num2?num1:num2;
+      document.getElementById("para").innerText=("The greator number is: "+max);
+   }
+    </script>
+</head>
+<body>
+    <div style="height: 200px;width: 300px;border: 2px solid black;margin: auto;">
+    <input type="text" name="" id="val1" placeholder="Enter first number">
+    <br><br>
+    <input type="text" name="" id="val2" placeholder="Enter second number">
+    <br><br>
+    <input type="button" value="greatornumber" onclick="findmax()">
+    <br><br>
+    <span id="para" ></span>
+    </div>
+
+</body>

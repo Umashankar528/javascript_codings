@@ -1,0 +1,27 @@
+<!-- create a html page to get the content of div tag and set it in another div tag on click -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function getanotherdv()
+        {
+          var mydv= document.getElementById("dv").innerHTML;
+           document.getElementById("dv1").innerHTML=mydv; 
+        }
+    </script>
+ </head>
+ <body>
+    <div id="dv" style="height: 300px;width: 300px;border: 2px solid blue;">
+        This is div 
+        <b>Javascript</b>
+        <img style="height: 200px;width: 200px;" src="images/car.jpg" alt="">
+    </div>
+    <div id="dv1" style="height: 300px;width: 300px;border: 2px solid red;" > </div>
+    <br><br>
+      <input type="button" value="setDvContent" onclick="getanotherdv()" >
+   
+ </body>
+ </html>

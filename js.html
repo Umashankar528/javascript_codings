@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--create a html page to read a content of one textbox and write that content in another textbox-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function setContent(){
+            var tbox=document.getElementById("txtbox").value;
+            document.getElementById("wbox").value=tbox;
+        }
+    </script>
+</head>
+<body>
+    <input type="text" placeholder="Enter any content" id="txtbox"><br>
+    <br><br>
+    <input type="text" id="wbox">
+    <br><br>
+    <input type="button" value="WriteContent" onclick="setContent()" >
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function getres()
+        {
+      var str = "Welcome to Kss";
+       var result = "";
+      result =result+"Entered String is: " + str + "<br>";
+      result =result+"Length of string is: " + str.length + "<br>";
+      var lowerStr = str.toLowerCase();
+      var firstIndex = str.indexOf("e");
+      result =result+"Index of 'i': " + firstIndex + "<br>";
+
+      var lastIndex = str.lastIndexOf("e");
+      result=result+"Last index of 'e': " + lastIndex + "<br>";
+      document.getElementById("dv").innerHTML = result;
+       }
+    </script>
+</head>
+<body>
+    <div id="dv" style="height: 400px;width: 700px;border: 2px solid black;padding: 10px;"></div>
+    <input type="button" value="Show" onclick="getres()">
+</body>
+</html>
